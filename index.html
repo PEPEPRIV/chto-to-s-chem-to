@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Чешуя · iridescent scales</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; overflow: hidden; background: #05060a; }
+    #app { position: fixed; inset: 0; }
+    canvas { display: block; }
+    .hint {
+      position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%);
+      font: 13px/1.4 ui-sans-serif, system-ui, -apple-system, sans-serif;
+      color: rgba(255,255,255,0.55); letter-spacing: .04em; pointer-events: none;
+      text-align: center; user-select: none;
+      transition: opacity .8s ease; text-shadow: 0 1px 8px rgba(0,0,0,.6);
+    }
+    .hint.fade { opacity: 0; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div class="hint">проведи мышью — чешуя зашелестит</div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
